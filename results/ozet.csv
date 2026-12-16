@@ -1,0 +1,4 @@
+Görev,Seçilen yöntem,Baseline (test),Seçilen model (test)
+Sınıflandırma (cut),Yapay Sinir Ağı (MLP),macro-F1 0.114,"macro-F1 0.781, acc 0.789"
+Regresyon (price),Random Forest,RMSE 3943 USD,"RMSE 518 USD, R² 0.9828"
+Kümeleme,"K-Means, k=3",—,silhouette 0.309
