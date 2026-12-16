@@ -1,0 +1,5 @@
+Model,CV RMSE,MAE (eğitim / test),MSE (eğitim / test),RMSE (eğitim / test),R2 (eğitim / test),MAPE (eğitim / test),Seçilen ayar
+Baseline (ortalama),3999.3,3043.6 / 3002.5,15995021 / 15545278,3999.4 / 3942.8,0.0000 / -0.0005,188.36 / 191.00,-
+Ridge (log hedef),928.6,473.2 / 458.3,862271 / 766540,928.6 / 875.5,0.9461 / 0.9507,11.67 / 11.64,{'model__regressor__alpha': 0.01}
+Random Forest,556.3,107.7 / 262.8,44867 / 267852,211.8 / 517.5,0.9972 / 0.9828,2.61 / 6.55,"{'model__max_depth': 20, 'model__min_samples_leaf': 1}"
+Yapay Sinir Ağı (MLP),599.4,291.5 / 291.1,315250 / 307468,561.5 / 554.5,0.9803 / 0.9802,7.16 / 7.35,"{'model__regressor__alpha': 0.01, 'model__regressor__hidden_layer_sizes': (128, 64, 32)}"
