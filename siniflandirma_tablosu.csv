@@ -1,5 +1,0 @@
-Model,CV macro-F1,Eğitim macro-F1,Test macro-F1,Fark (eğitim−test),Test accuracy,Test precision (macro),Test recall (macro),Seçilen ayar
-Baseline (en sık sınıf),0.1142,0.1142,0.1142,-0.0,0.3995,0.0799,0.2,-
-Lojistik Regresyon,0.5526,0.5525,0.5539,-0.0014,0.6575,0.6608,0.5328,"{'model__C': 1000, 'model__class_weight': None}"
-Random Forest,0.7634,0.9986,0.7749,0.2238,0.7768,0.7918,0.7634,"{'model__class_weight': None, 'model__max_depth': None, 'model__min_samples_leaf': 1}"
-Yapay Sinir Ağı (MLP),0.7697,0.7876,0.7813,0.0063,0.7892,0.7901,0.7753,"{'model__alpha': 0.01, 'model__hidden_layer_sizes': (128, 64, 32)}"
